@@ -1,0 +1,51 @@
+tenure,MonthlyCharges,TotalCharges,LTV,Contract,InternetService,PaymentMethod,Churn
+72,117.8,8684.8,8481.6,One year,Fiber optic,Bank transfer (automatic),Yes
+70,115.65,7968.85,8095.5,One year,Fiber optic,Credit card (automatic),Yes
+70,115.55,8127.6,8088.5,One year,Fiber optic,Credit card (automatic),Yes
+70,114.2,7723.9,7994.0,Two year,Fiber optic,Bank transfer (automatic),Yes
+67,118.35,7804.15,7929.45,One year,Fiber optic,Bank transfer (automatic),Yes
+72,109.25,8109.8,7866.0,One year,Fiber optic,Electronic check,Yes
+67,116.2,7752.3,7785.400000000001,Two year,Fiber optic,Credit card (automatic),Yes
+71,108.6,7690.9,7710.599999999999,Two year,Fiber optic,Credit card (automatic),Yes
+68,113.15,7856.0,7694.200000000001,Two year,Fiber optic,Electronic check,Yes
+71,108.05,7532.15,7671.55,Two year,Fiber optic,Electronic check,Yes
+70,109.5,7534.65,7665.0,One year,Fiber optic,Bank transfer (automatic),Yes
+70,109.5,7674.55,7665.0,One year,Fiber optic,Electronic check,Yes
+71,106.0,7723.7,7526.0,Two year,Fiber optic,Bank transfer (automatic),Yes
+72,104.15,7689.95,7498.8,Two year,Fiber optic,Bank transfer (automatic),Yes
+68,110.0,7611.85,7480.0,Two year,Fiber optic,Bank transfer (automatic),Yes
+69,108.4,7318.2,7479.6,Two year,Fiber optic,Bank transfer (automatic),Yes
+71,105.1,7548.1,7462.099999999999,Month-to-month,Fiber optic,Credit card (automatic),Yes
+67,111.3,7482.1,7457.099999999999,One year,Fiber optic,Electronic check,Yes
+72,103.4,7372.65,7444.8,Two year,Fiber optic,Electronic check,Yes
+68,108.45,7176.55,7374.6,One year,Fiber optic,Electronic check,Yes
+69,106.5,7348.8,7348.5,Two year,Fiber optic,Bank transfer (automatic),Yes
+66,110.9,7432.05,7319.400000000001,One year,Fiber optic,Credit card (automatic),Yes
+66,110.85,7491.75,7316.099999999999,One year,Fiber optic,Electronic check,Yes
+67,108.75,7156.2,7286.25,Two year,Fiber optic,Credit card (automatic),Yes
+70,104.0,7250.15,7280.0,Two year,Fiber optic,Credit card (automatic),Yes
+69,104.7,7220.35,7224.3,One year,Fiber optic,Bank transfer (automatic),Yes
+70,102.95,7101.5,7206.5,Month-to-month,Fiber optic,Electronic check,Yes
+69,104.05,7262.0,7179.45,One year,Fiber optic,Bank transfer (automatic),Yes
+69,103.95,7446.9,7172.55,Month-to-month,Fiber optic,Electronic check,Yes
+68,105.3,7299.65,7160.4,Month-to-month,Fiber optic,Electronic check,Yes
+65,109.15,6941.2,7094.75,Month-to-month,Fiber optic,Electronic check,Yes
+65,108.65,6937.95,7062.25,Two year,Fiber optic,Bank transfer (automatic),Yes
+66,106.05,6981.35,6999.3,Two year,Fiber optic,Credit card (automatic),Yes
+66,105.95,6975.25,6992.7,One year,Fiber optic,Credit card (automatic),Yes
+67,104.1,7040.85,6974.7,One year,Fiber optic,Electronic check,Yes
+66,105.0,7133.25,6930.0,Month-to-month,Fiber optic,Credit card (automatic),Yes
+65,106.25,6979.8,6906.25,One year,Fiber optic,Electronic check,Yes
+67,102.95,6886.25,6897.650000000001,Month-to-month,Fiber optic,Credit card (automatic),Yes
+70,98.3,6859.5,6881.0,Two year,Fiber optic,Bank transfer (automatic),Yes
+66,104.05,6890.0,6867.3,One year,Fiber optic,Electronic check,Yes
+69,99.45,7007.6,6862.05,Month-to-month,Fiber optic,Credit card (automatic),Yes
+65,105.5,6985.65,6857.5,Month-to-month,Fiber optic,Electronic check,Yes
+65,105.25,6786.4,6841.25,Month-to-month,Fiber optic,Bank transfer (automatic),Yes
+68,100.2,6851.65,6813.6,Month-to-month,Fiber optic,Electronic check,Yes
+61,111.6,6876.05,6807.599999999999,Two year,Fiber optic,Credit card (automatic),Yes
+63,107.5,6873.75,6772.5,One year,Fiber optic,Electronic check,Yes
+66,102.45,6615.15,6761.7,One year,Fiber optic,Credit card (automatic),Yes
+64,105.65,6903.1,6761.6,One year,Fiber optic,Credit card (automatic),Yes
+72,92.45,6440.25,6656.400000000001,Two year,DSL,Credit card (automatic),Yes
+71,93.7,6585.35,6652.7,Two year,Fiber optic,Bank transfer (automatic),Yes

@@ -1,0 +1,88 @@
+
+======================================================================
+         CUSTOMER RETENTION STRATEGY & RECOMMENDATIONS
+======================================================================
+
+BUSINESS CONTEXT
+----------------------------------------------------------------------
+  Total Customers:            7,043
+  Overall Churn Rate:         26.54%
+  Total Revenue (LTV Base):   $16,055,091.45
+  Revenue Lost to Churn:      $2,862,576.90
+  High-Value At-Risk Revenue: $1,409,654.25
+  LTV Threshold (P75):        $3786.10
+
+======================================================================
+STRATEGY 1 - CONTRACT INCENTIVES
+======================================================================
+  PROBLEM:  Month-to-month customers churn at 3-4x the rate of annual customers.
+  ACTIONS:
+    [+] Offer 2-3 months free when upgrading from monthly to annual contract.
+    [+] Create a "Lock-in Reward" - discount increases with contract length.
+    [+] Send targeted upgrade offers after 3 months of service.
+    [+] Bundle annual contracts with premium add-ons (security, tech support).
+  EXPECTED IMPACT: 15-20% reduction in month-to-month churn.
+
+======================================================================
+STRATEGY 2 - PRICING ACTIONS
+======================================================================
+  PROBLEM:  High monthly charges are a leading churn predictor.
+  ACTIONS:
+    [+] Introduce tiered pricing: "Basic", "Standard", "Premium" bundles.
+    [+] Price-match guarantee for loyal customers (tenure > 24 months).
+    [+] Proactive billing review: contact customers when charges spike >15%.
+    [+] Offer automatic payment discounts (switch from electronic check to autopay).
+  EXPECTED IMPACT: 10-12% reduction in price-driven churn.
+
+======================================================================
+STRATEGY 3 - RETENTION CAMPAIGNS
+======================================================================
+  PROBLEM:  New customers (tenure <= 12 months) churn at the highest rate.
+  ACTIONS:
+    [+] Onboarding campaign: 3-touch welcome series in first 90 days.
+    [+] Churn prediction alert: Flag ML-identified at-risk customers for outreach.
+    [+] "Save" team: Dedicated retention agents for high-value churning customers.
+    [+] Win-back campaign: 20-30% discount for churned customers returning within 6 months.
+    [+] NPS survey at 30/60/90 days to identify dissatisfied customers early.
+  EXPECTED IMPACT: 18-25% reduction in new customer churn.
+
+======================================================================
+STRATEGY 4 - LOYALTY PROGRAMS
+======================================================================
+  PROBLEM:  No loyalty rewards for long-standing customers who generate most revenue.
+  ACTIONS:
+    [+] Loyalty tiers: Bronze (12+ mo), Silver (24+ mo), Gold (48+ mo), Platinum (60+ mo).
+    [+] Points system: Earn points on monthly bill, redeem for service credits.
+    [+] Priority support: Gold/Platinum customers get dedicated support lines.
+    [+] Exclusive offers: Early access to new products, free speed upgrades.
+    [+] Anniversary rewards: Discount at each 12-month milestone.
+  EXPECTED IMPACT: 20-30% improvement in long-term customer retention.
+
+======================================================================
+STRATEGY 5 - SERVICE IMPROVEMENTS
+======================================================================
+  PROBLEM:  Customers without TechSupport & OnlineSecurity churn significantly more.
+  ACTIONS:
+    [+] Bundle TechSupport + OnlineSecurity as free 3-month trials for at-risk customers.
+    [+] Improve fiber optic service quality - it shows highest churn despite premium pricing.
+    [+] Promote auto-payment to reduce electronic check usage (which correlates with churn).
+    [+] Special senior citizen program with simplified plans and dedicated phone support.
+  EXPECTED IMPACT: 8-15% reduction in service-driven churn.
+
+======================================================================
+PRIORITY ACTION MATRIX
+======================================================================
+  IMMEDIATE (0-30 days):
+    -> Deploy ML model to score all current customers
+    -> Activate "Save" team for high-value at-risk customers ($1,409,654 at stake)
+    -> Launch contract upgrade campaign with 2-month free incentive
+
+  SHORT-TERM (30-90 days):
+    -> Implement onboarding campaign for new customers
+    -> Bundle security + support services as free trials
+    -> Fix electronic check friction - promote autopay
+
+  LONG-TERM (90+ days):
+    -> Roll out full loyalty tier program
+    -> Investigate and improve fiber optic service quality
+    -> Build real-time churn scoring dashboard for customer success team

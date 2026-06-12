@@ -1,0 +1,13 @@
+
+=== BUSINESS INSIGHTS FROM EDA ===
+
+1. CHURN RATE: 26.54% of customers have churned — this is a significant revenue risk.
+2. TENURE: Avg tenure is 32.37 months. New customers (low tenure) churn at higher rates.
+3. MONTHLY CHARGES: Avg = $64.76. Higher charges correlate with higher churn.
+4. CONTRACT TYPE: Month-to-month contracts show 3-4x higher churn vs annual/biennial contracts.
+5. PAYMENT METHOD: Electronic check users show the highest churn rate (~45%).
+6. INTERNET SERVICE: Fiber optic customers churn at nearly 2x the rate of DSL customers.
+7. SENIOR CITIZENS: Senior customers churn at a higher rate than non-seniors.
+8. ADD-ON SERVICES: Customers without tech support, online security, or backup churn more.
+9. PAPERLESS BILLING: Customers on paperless billing churn more (possibly tech-savvy, price-sensitive).
+10. DEPENDENTS/PARTNER: Customers with dependents/partners churn significantly less.

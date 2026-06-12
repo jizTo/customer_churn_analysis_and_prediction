@@ -1,0 +1,40 @@
+
+=== CUSTOMER SEGMENTATION INSIGHTS ===
+
+  [New (<= 12 mo)]
+    Customers:       2186
+    Churned:         1037
+    Churn Rate:      47.44%
+    Avg Monthly:     $56.1
+    Total Revenue:   $617,024.12
+    Revenue Share:   3.84%
+
+  [Short-term (13-24 mo)]
+    Customers:       1024
+    Churned:         294
+    Churn Rate:      28.71%
+    Avg Monthly:     $61.36
+    Total Revenue:   $1,153,287.70
+    Revenue Share:   7.18%
+
+  [Mid-term (25-48 mo)]
+    Customers:       1594
+    Churned:         325
+    Churn Rate:      20.39%
+    Avg Monthly:     $65.93
+    Total Revenue:   $3,810,380.35
+    Revenue Share:   23.71%
+
+  [Long-term (> 48 mo)]
+    Customers:       2239
+    Churned:         213
+    Churn Rate:      9.51%
+    Avg Monthly:     $73.95
+    Total Revenue:   $10,490,848.75
+    Revenue Share:   65.28%
+
+KEY FINDINGS:
+  - New customers have the highest churn risk.
+  - Long-term customers are the most valuable and most loyal.
+  - Mid-to-long term customers generate the bulk of revenue.
+  - Focus retention efforts on New & Short-term segments.
