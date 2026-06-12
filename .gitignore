@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.idea/
+.vscode/
+
+# Project specific
+# We want to keep outputs/charts and outputs/reports as they are part of the deliverable,
+# but we might want to ignore large datasets or models if they exceed github size limits.
+# For now, leaving them since they are likely under 100MB and part of the project.
